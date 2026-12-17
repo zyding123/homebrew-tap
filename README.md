@@ -19,6 +19,6 @@ brew install --cask zyding123/tap/allowanywhere
 ```
 
 - 项目主页：https://github.com/zyding123/allow-anywhere
-- 用 Homebrew 安装时，安装包通过命令行下载，通常不会带上隔离属性，首次打开一般不需要「仍要打开」。
+- Homebrew 7 仍会给下载的 App 加上 `com.apple.quarantine` 隔离属性（实测）。当前是 ad-hoc 签名、**未公证**，首次打开仍需 **右键 → 打开**，或先执行 `xattr -dr com.apple.quarantine /Applications/AllowAnywhere.app`。
 - 应用内置更新检查（v0.1.2+）；也可以 `brew upgrade --cask allowanywhere` 更新到 tap 里的最新版本。
 - 卸载：`brew uninstall --cask allowanywhere`（加 `--zap` 同时清理偏好与缓存）。
