@@ -9,6 +9,7 @@ Homebrew tap for macOS apps by [zyding123](https://github.com/zyding123).
 ```bash
 brew tap zyding123/tap
 brew install --cask allowanywhere
+# 若 Homebrew 提示 untrusted tap（Homebrew 7 起）：先执行 brew trust zyding123/tap，再重试安装
 ```
 
 或一条命令：
